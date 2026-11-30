@@ -36,7 +36,7 @@
     },
     {
      "class": "DepictionTableTextView",
-      "text": "2.2.98",
+      "text": "2.2.99",
      "title": "版本"
     },
     {
@@ -46,7 +46,7 @@
     },
     {
      "class": "DepictionTableTextView",
-      "text": "2026年11月29日",
+      "text": "2026年11月30日",
      "title": "更新日期"
     },
     {
@@ -70,6 +70,11 @@
    "class": "DepictionStackView",
     "tabname": "更新日志",
      "views": [
+       {
+        "markdown": "#### 版本: 2.2.99\n1、修复桌面残留设备信息问题\n2、修复自动禁用 SIM 卡失败问题\n3、灵动岛消息新增横屏时使用默认系统消息样式，竖屏时使用灵动岛消息，灵动岛消息点击直接跳转对应应用，上滑关闭消息岛",
+        "useSpacing": true,
+        "class": "DepictionMarkdownView"
+       },
       {
        "markdown": "#### 版本: 2.2.98\n基于 2.2.98debug023 发布，支持 rootless 与 roothide。\n包含通知上岛消息胶囊、悬浮信息药丸及现有功能。\n新增灵动岛铃声与锁定状态提示的独立隐藏开关，默认关闭。",
        "useSpacing": true,
