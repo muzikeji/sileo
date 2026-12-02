@@ -36,7 +36,7 @@
         },
         {
           "class": "DepictionTableTextView",
-          "text": "2.3.00",
+          "text": "2.3.01",
           "title": "版本"
         },
         {
@@ -46,7 +46,7 @@
         },
         {
           "class": "DepictionTableTextView",
-          "text": "2026年12月1日",
+          "text": "2026年12月2日",
           "title": "更新日期"
         },
         {
@@ -70,6 +70,11 @@
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
+        {
+          "markdown": "#### 版本: 2.3.01\n修复部分 bug，优化稳定性。",
+          "useSpacing": true,
+          "class": "DepictionMarkdownView"
+        },
         {
           "markdown": "#### 版本: 2.3.00\n新增自定义纪念日，支持多种重复方式与节日统一排序，显示数量可设为 1～10 项。\n优化日期弹层：当前温度与三日天气、天气上下留白一致、年月与节日倒计时标题对齐，内容自适应高度，静态完整展示。\n完善通知点击动作与生命周期处理。\n录音云盘仅保留坚果云、iCloud Drive、WebDAV，移除其他云盘实现和授权入口，旧配置安全切换为关闭。",
           "useSpacing": true,
