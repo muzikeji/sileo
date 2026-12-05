@@ -36,7 +36,7 @@
         },
         {
           "class": "DepictionTableTextView",
-          "text": "2.3.01",
+          "text": "2.3.02",
           "title": "版本"
         },
         {
@@ -46,7 +46,7 @@
         },
         {
           "class": "DepictionTableTextView",
-          "text": "2026年12月2日",
+          "text": "2026年12月5日",
           "title": "更新日期"
         },
         {
@@ -70,6 +70,11 @@
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
+        {
+          "markdown": "#### 版本: 2.3.02\n优化设置页渐变背景，适配深浅色外观；改进系统字体、圆角边框与菜单交互。",
+          "useSpacing": true,
+          "class": "DepictionMarkdownView"
+        },
         {
           "markdown": "#### 版本: 2.3.01\n修复部分 bug，优化稳定性。",
           "useSpacing": true,
