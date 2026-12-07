@@ -36,7 +36,7 @@
         },
         {
           "class": "DepictionTableTextView",
-          "text": "2.3.02",
+          "text": "2.3.03",
           "title": "版本"
         },
         {
@@ -46,7 +46,7 @@
         },
         {
           "class": "DepictionTableTextView",
-          "text": "2026年12月5日",
+          "text": "2026年12月7日",
           "title": "更新日期"
         },
         {
@@ -71,7 +71,7 @@
       "tabname": "更新日志",
       "views": [
         {
-          "markdown": "#### 版本: 2.3.02\n优化设置页渐变背景，适配深浅色外观；改进系统字体、圆角边框与菜单交互。",
+          "markdown": "#### 版本: 2.3.03\n增加状态栏主福卡、Wi-Fi、服务网络、电池等图标自定义样式及颜色。\n\n#### 版本: 2.3.02\n优化设置页渐变背景，适配深浅色外观；改进系统字体、圆角边框与菜单交互。",
           "useSpacing": true,
           "class": "DepictionMarkdownView"
         },

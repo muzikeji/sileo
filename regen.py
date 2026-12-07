@@ -126,7 +126,7 @@ def main():
             if pkg and pkg not in existing:
                 blocks.append(st)
     blocks.sort(key=lambda b: b.split('Package: ', 1)[1].split('\n', 1)[0].lower() if 'Package: ' in b else '')
-    body = '\n'.join(blocks) + '\n'
+    body = '\n\n'.join(block.rstrip('\n') for block in blocks) + '\n'
 
     (ROOT / 'Packages').write_text(body)
 
