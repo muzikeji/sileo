@@ -36,7 +36,7 @@
         },
         {
           "class": "DepictionTableTextView",
-          "text": "2.3.04",
+          "text": "2.3.07",
           "title": "版本"
         },
         {
@@ -46,7 +46,7 @@
         },
         {
           "class": "DepictionTableTextView",
-          "text": "2026年12月13日",
+          "text": "2026年12月20日",
           "title": "更新日期"
         },
         {
@@ -70,6 +70,11 @@
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 版本: 2.3.07\n1、新增「桌面布局」：仅作用于主屏幕，可自定义列数与行数\n2、主屏幕图标支持按设定比例缩放（0.6~1.4），格子间距保持原样\n3、文件夹与 Dock 的布局不受影响\n4、修改设置后立即生效，无需重启桌面",
+          "useSpacing": true
+        },
         {
           "class": "DepictionMarkdownView",
           "markdown": "#### 版本: 2.3.06\n1、新增长按左胶囊打开日期弹岛（与时间胶囊长按是同一个弹岛），设置中可关闭\n2、播放中点击胶囊暂停后，歌曲封面停止转动、歌曲信息停止滚动\n3、优化左胶囊手势响应速度与长按识别，避免被状态栏长按抢占\n4、移除安装包内未使用的字体文件，安装体积减少约 40%",
