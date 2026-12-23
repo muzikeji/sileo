@@ -1,0 +1,49 @@
+name: publish
+
+# 把一个已构建好的 deb 收进源里，并重建 Packages* / Release。
+# 用法：往 pending/ 里放一个 {"url","filename"} 的 json 提交即可（提交后本工作流自动把它搬进 roothide/）。
+
+on:
+  push:
+    paths:
+      - 'pending/*.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 依赖
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq dpkg-dev
+          python3 -m pip install --quiet zstandard
+
+      - name: 收包入库
+        run: |
+          shopt -s nullglob
+          for f in pending/*.json; do
+            url=$(python3 -c "import json;print(json.load(open('$f'))['url'])")
+            name=$(python3 -c "import json;print(json.load(open('$f'))['filename'])")
+            echo "抓取 $name <- $url"
+            curl -fL --retry 3 --retry-delay 2 -o "roothide/$name" "$url"
+            dpkg-deb -I "roothide/$name" > /dev/null   # 不是合法 deb 直接失败
+            rm -f "$f"
+          done
+
+      - name: 重建索引
+        run: python3 regen.py
+
+      - name: 提交
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "无变化"; exit 0; fi
+          git commit -m "publish: 自动收包并重建索引"
+          git push

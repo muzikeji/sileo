@@ -1,0 +1,42 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.3",
+  "tintColor": "#3B82F6",
+  "headerImage": "https://muzikeji.github.io/sileo/icons/com.muzikeji.githubfaster.png",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "描述",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "## MuziGitHubFaster\n把 GitHub 相关域名的解析结果，换成当前网络里最快的那条 GitHub 直连 IP。不走代理、不改 hosts、不动 TLS，证书校验、Apple 账号、git push 的 keychain 全部照旧。\n\n### 做了什么\n- 进程内 hook `getaddrinfo`，命中 GitHub 域名时直接返还真 IP\n- 首次用到就在后台对候选 IP 做 TCP 443 建连测速，之后按最快的那条走，默认 6 小时重测\n- 覆盖 github.com / api / codeload / gist / ssh / raw / objects / media / avatars / camo / user-images / *.githubassets.com / *.github.io\n- 非 GitHub 域名零加锁、零开销，原样交回系统；出错只会退化成原来的慢，不会断网\n\n### 覆盖范围\n| 域名 | 候选 IP |\n| --- | --- |\n| github.com | 20.205.243.166 / 140.82.112.3 / 140.82.113.3 / 20.27.177.113 |\n| api.github.com | 20.205.243.168 / 140.82.112.6 |\n| codeload.github.com | 20.205.243.165 / 140.82.112.9 |\n| *.githubusercontent.com | 185.199.108.133 ~ 185.199.111.133 |\n\n### 命令行 ghf\n    ghf status                 看开关 / 模式 / 当前解析到的 IP\n    ghf bench                  全量测速，逐个候选报建连耗时\n    ghf on | ghf off           开关，改完即时生效\n    ghf mode auto|fixed|off    切模式（默认 auto）\n    ghf set github.com 1.2.3.4 给某个域名钉死 IP\n\n用 mobile 用户跑（NewTerm / ssh mobile@设备 默认就是）。\n\n### 限制\n只覆盖走 `getaddrinfo` 的客户端（绝大多数 App / Safari 是）；只有 IPv4 候选，纯 v6 网络下不生效；遇到 SNI 阻断或网络层封 GitHub 段换 IP 也没用。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "text": "1.0.0",
+          "title": "版本"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "text": "2026年12月24日",
+          "title": "更新日期"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "text": "iOS 15.0+ · roothide",
+          "title": "支持的系统"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "text": "muzikeji",
+          "title": "作者"
+        }
+      ]
+    }
+  ]
+}
