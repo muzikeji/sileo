@@ -1890,6 +1890,22 @@ SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.scheduler.j
 Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.scheduler.json
 Icon: https://muzikeji.github.io/Sileo/icons/scheduler.png
 
+Package: com.muzikeji.githubfaster
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Muzi
+Filename: roothide/com.muzikeji.githubfaster_1.0.0_iphoneos-arm64e.deb
+Size: 12586
+MD5sum: 8e73a793db6833bc1e47932a872e64f4
+SHA256: 0b286ea570d66adea6f04030d46d57690a1369adc187bbad68036484d3db7600
+Name: MuziGitHubFaster
+Description: 把 github.com、raw.githubusercontent.com、codeload.github.com 等域名的解析结果换成当前网络里最快的那条 GitHub 直连 IP，纯本机解析改写，不走代理、不改 hosts、不动 TLS，Apple 账号与证书校验照旧。默认自动测速择优，可用 ghf 命令切换模式或指定 IP。
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Section: Tweaks
+SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzikeji.githubfaster.json
+Depiction: https://muzikeji.github.io/sileo/depictions/com.muzikeji.githubfaster.json
+Icon: https://muzikeji.github.io/sileo/icons/com.muzikeji.githubfaster.png
+
 Package: com.muzikeji.splitfloat
 Version: 5.0.7
 Architecture: iphoneos-arm64e
