@@ -571,6 +571,210 @@ Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
 Icon: https://muzikeji.github.io/sileo/icons/mupill.png
 
 Package: com.muzi.mupill
+Version: 1.0.10
+Architecture: iphoneos-arm64
+Maintainer: Muzi
+Filename: rootless/com.muzi.mupill_1.0.10_iphoneos-arm64.deb
+Size: 273942
+MD5sum: ec25d80609ad746cff1380efd8c62c1a
+SHA256: 45ba7bc597ffc667dac9411ed98aad71b967384ad96ac52a97a397dfe92cfb6a
+Name: 悬浮药丸独立版(rootless)
+Description: 桌面悬浮信息药丸独立版：最多三个竖屏悬浮窗 + 一个横屏悬浮窗，各窗口独立配置（实时网速 / CPU / 内存 / 时间 / 农历 / 公历 / 周几 / 电池电量），Liquid Glass 风格，透明度与字号可调，元素颜色可自定义或随机，拖动持久化，锁屏自动隐藏，截图/录屏/屏幕镜像时自动隐藏。1.0.10：透明/去边框样式的背景反色改为 0.05s 高频采样（只渲染药丸所在区域），反转响应接近即时，不再慢半拍。
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.muzi.mutool
+Section: Tweaks
+SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
+Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
+Icon: https://muzikeji.github.io/sileo/icons/mupill.png
+
+Package: com.muzi.mupill
+Version: 1.0.10
+Architecture: iphoneos-arm64e
+Maintainer: Muzi
+Filename: roothide/com.muzi.mupill_1.0.10_iphoneos-arm64e.deb
+Size: 269694
+MD5sum: f7938e794fd958e636ae98eaaeae9dac
+SHA256: 0611771ce5a3e898f0587aeb3d5b65170eacab60737cc0bb77f3e99e87309b5a
+Name: 悬浮药丸独立版(roothide)
+Description: 桌面悬浮信息药丸独立版：最多三个竖屏悬浮窗 + 一个横屏悬浮窗，各窗口独立配置（实时网速 / CPU / 内存 / 时间 / 农历 / 公历 / 周几 / 电池电量），Liquid Glass 风格，透明度与字号可调，元素颜色可自定义或随机，拖动持久化，锁屏自动隐藏，截图/录屏/屏幕镜像时自动隐藏。1.0.10：透明/去边框样式的背景反色改为 0.05s 高频采样（只渲染药丸所在区域），反转响应接近即时，不再慢半拍。
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.muzi.mutool
+Section: Tweaks
+SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
+Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
+Icon: https://muzikeji.github.io/sileo/icons/mupill.png
+
+Package: com.muzi.mupill
+Version: 1.0.11
+Architecture: iphoneos-arm64
+Maintainer: Muzi
+Filename: rootless/com.muzi.mupill_1.0.11_iphoneos-arm64.deb
+Size: 275536
+MD5sum: 3d087ec8a64e2cd6b92f1c4bad214af7
+SHA256: ba095dfac4a1ff45516723f4817497183e4c9174c45b3ec9573998d9a2b01638
+Name: 悬浮药丸独立版(rootless)
+Description: 桌面悬浮信息药丸独立版：最多三个竖屏悬浮窗 + 一个横屏悬浮窗，各窗口独立配置（实时网速 / CPU / 内存 / 时间 / 农历 / 公历 / 周几 / 电池电量），Liquid Glass 风格，透明度与字号可调，元素颜色可自定义或随机，拖动持久化，锁屏自动隐藏，截图/录屏/屏幕镜像时自动隐藏。1.0.11：纯文字/去边框样式的文字反色完全改用 Helium 方案——移除旧的 0.05s 高频截图采样（慢且主线程开销大），改为 CABackdropLayer + colorInvert 反色滤镜 + 字形 mask：反色图层由 GPU 实时采样窗口背后内容，字形区域显示背景反色（深背景白字/亮背景黑字），背景变化零延迟跟随、无轮询、无主线程采样开销；「背景反色检测」滑杆随之移除。
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.muzi.mutool
+Section: Tweaks
+SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
+Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
+Icon: https://muzikeji.github.io/sileo/icons/mupill.png
+
+Package: com.muzi.mupill
+Version: 1.0.11
+Architecture: iphoneos-arm64e
+Maintainer: Muzi
+Filename: roothide/com.muzi.mupill_1.0.11_iphoneos-arm64e.deb
+Size: 270576
+MD5sum: 4bd0c3d7ae4f0df46dcd12d13063e9bd
+SHA256: 511d54bb7d00f417c3f37de4338eddf257d93013c4a116a1eb073c89c2bee727
+Name: 悬浮药丸独立版(roothide)
+Description: 桌面悬浮信息药丸独立版：最多三个竖屏悬浮窗 + 一个横屏悬浮窗，各窗口独立配置（实时网速 / CPU / 内存 / 时间 / 农历 / 公历 / 周几 / 电池电量），Liquid Glass 风格，透明度与字号可调，元素颜色可自定义或随机，拖动持久化，锁屏自动隐藏，截图/录屏/屏幕镜像时自动隐藏。1.0.11：纯文字/去边框样式的文字反色完全改用 Helium 方案——移除旧的 0.05s 高频截图采样（慢且主线程开销大），改为 CABackdropLayer + colorInvert 反色滤镜 + 字形 mask：反色图层由 GPU 实时采样窗口背后内容，字形区域显示背景反色（深背景白字/亮背景黑字），背景变化零延迟跟随、无轮询、无主线程采样开销；「背景反色检测」滑杆随之移除。
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.muzi.mutool
+Section: Tweaks
+SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
+Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
+Icon: https://muzikeji.github.io/sileo/icons/mupill.png
+
+Package: com.muzi.mupill
+Version: 1.0.12
+Architecture: iphoneos-arm64
+Maintainer: Muzi
+Filename: rootless/com.muzi.mupill_1.0.12_iphoneos-arm64.deb
+Size: 276618
+MD5sum: ed1252f0dae3cde69aa406650637edf5
+SHA256: 3fc3321db1da4474b5620832fca37eff03ffe4f67d36fb0ce3a8425b89bedb7d
+Name: 悬浮药丸独立版(rootless)
+Description: 桌面悬浮信息药丸独立版：最多三个竖屏悬浮窗 + 一个横屏悬浮窗，各窗口独立配置（实时网速 / CPU / 内存 / 时间 / 农历 / 公历 / 周几 / 电池电量），Liquid Glass 风格，透明度与字号可调，元素颜色可自定义或随机，拖动持久化，锁屏自动隐藏，截图/录屏/屏幕镜像时自动隐藏。1.0.12：悬浮药丸旋转逻辑同步主仓 2.2.34/2.2.35——优化药丸旋转：①方向源改用 UIApplication 私有 _frontMostAppOrientation（直接返回前台应用界面方向，不依赖 SpringBoard 场景/状态栏方向，后者在 SpringBoard 进程恒报竖屏），并新增 0.4s 主线程方向轮询捕捉前台 App 横竖屏变化（SpringBoard 状态栏方向通知对前台 App 旋转不可靠）；竖屏应用只显示竖屏三悬浮、横屏应用只显示横屏悬浮，均不跟随传感器旋转、无黑影。②旋转过渡期整窗隐藏：状态栏方向变化预告（WillChange）后立即隐藏模块窗口，系统旋转快照不完全包含磨砂窗口（消除 UIVisualEffectView 黑块/黑角），旋转完成后恢复显隐。1.0.11：纯文字/去边框样式的文字反色完全改用 Helium 方案——移除旧的 0.05s 高频截图采样（慢且主线程开销大），改为 CABackdropLayer + colorInvert 反色滤镜 + 字形 mask：反色图层由 GPU 实时采样窗口背后内容，字形区域显示背景反色（深背景白字/亮背景黑字），背景变化零延迟跟随、无轮询、无主线程采样开销；「背景反色检测」滑杆随之移除。
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.muzi.mutool
+Section: Tweaks
+SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
+Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
+Icon: https://muzikeji.github.io/sileo/icons/mupill.png
+
+Package: com.muzi.mupill
+Version: 1.0.12
+Architecture: iphoneos-arm64e
+Maintainer: Muzi
+Filename: roothide/com.muzi.mupill_1.0.12_iphoneos-arm64e.deb
+Size: 271666
+MD5sum: b55b553272ae377660865fdd643ff225
+SHA256: dffec9525f24f183c7a73aeaa8a8a4d65ba2c2bac65f11d8d235b32bf178687e
+Name: 悬浮药丸独立版(roothide)
+Description: 桌面悬浮信息药丸独立版：最多三个竖屏悬浮窗 + 一个横屏悬浮窗，各窗口独立配置（实时网速 / CPU / 内存 / 时间 / 农历 / 公历 / 周几 / 电池电量），Liquid Glass 风格，透明度与字号可调，元素颜色可自定义或随机，拖动持久化，锁屏自动隐藏，截图/录屏/屏幕镜像时自动隐藏。1.0.12：悬浮药丸旋转逻辑同步主仓 2.2.34/2.2.35——优化药丸旋转：①方向源改用 UIApplication 私有 _frontMostAppOrientation（直接返回前台应用界面方向，不依赖 SpringBoard 场景/状态栏方向，后者在 SpringBoard 进程恒报竖屏），并新增 0.4s 主线程方向轮询捕捉前台 App 横竖屏变化（SpringBoard 状态栏方向通知对前台 App 旋转不可靠）；竖屏应用只显示竖屏三悬浮、横屏应用只显示横屏悬浮，均不跟随传感器旋转、无黑影。②旋转过渡期整窗隐藏：状态栏方向变化预告（WillChange）后立即隐藏模块窗口，系统旋转快照不完全包含磨砂窗口（消除 UIVisualEffectView 黑块/黑角），旋转完成后恢复显隐。1.0.11：纯文字/去边框样式的文字反色完全改用 Helium 方案——移除旧的 0.05s 高频截图采样（慢且主线程开销大），改为 CABackdropLayer + colorInvert 反色滤镜 + 字形 mask：反色图层由 GPU 实时采样窗口背后内容，字形区域显示背景反色（深背景白字/亮背景黑字），背景变化零延迟跟随、无轮询、无主线程采样开销；「背景反色检测」滑杆随之移除。
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.muzi.mutool
+Section: Tweaks
+SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
+Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
+Icon: https://muzikeji.github.io/sileo/icons/mupill.png
+
+Package: com.muzi.mupill
+Version: 1.0.14
+Architecture: iphoneos-arm64
+Maintainer: Muzi
+Filename: rootless/com.muzi.mupill_1.0.14_iphoneos-arm64.deb
+Size: 298982
+MD5sum: a99ccc8df91b04dcac0987b42033cc90
+SHA256: 9d78c03003cbcd82c08d1533c4099624c0834dacc8c57e6587afa83b484b9c79
+Name: 悬浮药丸独立版(rootless)
+Description: 桌面悬浮信息药丸独立版：最多三个竖屏悬浮窗 + 一个横屏悬浮窗，各窗口独立配置（实时网速 / CPU / 内存 / 时间 / 农历 / 公历 / 周几 / 电池电量），Liquid Glass 风格，透明度与字号可调，元素颜色可自定义或随机，拖动持久化，锁屏自动隐藏，截图/录屏/屏幕镜像时自动隐藏。1.0.14：悬浮药丸旋转同步主仓 2.2.36——承载窗口关闭系统自动旋转（setAutorotates:NO），窗口固定竖屏坐标系，内容旋转角只由前台 App 方向推导，消除旋转动画中途取到瞬时方向导致的错乱；修正逆时针横屏（LandscapeLeft 4）被上界误判丢弃的问题；设备方向通知改为仅触发即时轮询与动画结束后的补对齐，不再参与方向判定；旋转过渡期改用 setVisible:NO 统一隐藏，恢复前按最终方向对齐内容与位置。同步四模块位置微调按模块前缀读写独立坐标、固定位置为公共设置；设置页新增「启用悬浮药丸」总开关，控制中心按钮改为同一总开关。1.0.12：悬浮药丸旋转逻辑同步主仓 2.2.34/2.2.35——优化药丸旋转：①方向源改用 UIApplication 私有 _frontMostAppOrientation（直接返回前台应用界面方向，不依赖 SpringBoard 场景/状态栏方向，后者在 SpringBoard 进程恒报竖屏），并新增 0.4s 主线程方向轮询捕捉前台 App 横竖屏变化（SpringBoard 状态栏方向通知对前台 App 旋转不可靠）；竖屏应用只显示竖屏三悬浮、横屏应用只显示横屏悬浮，均不跟随传感器旋转、无黑影。②旋转过渡期整窗隐藏：状态栏方向变化预告（WillChange）后立即隐藏模块窗口，系统旋转快照不完全包含磨砂窗口（消除 UIVisualEffectView 黑块/黑角），旋转完成后恢复显隐。1.0.11：纯文字/去边框样式的文字反色完全改用 Helium 方案——移除旧的 0.05s 高频截图采样（慢且主线程开销大），改为 CABackdropLayer + colorInvert 反色滤镜 + 字形 mask：反色图层由 GPU 实时采样窗口背后内容，字形区域显示背景反色（深背景白字/亮背景黑字），背景变化零延迟跟随、无轮询、无主线程采样开销；「背景反色检测」滑杆随之移除。
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.muzi.mutool
+Section: Tweaks
+SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
+Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
+Icon: https://muzikeji.github.io/sileo/icons/mupill.png
+
+Package: com.muzi.mupill
+Version: 1.0.14
+Architecture: iphoneos-arm64e
+Maintainer: Muzi
+Filename: roothide/com.muzi.mupill_1.0.14_iphoneos-arm64e.deb
+Size: 293638
+MD5sum: 77d71be64921bf6b0d761337c09dd059
+SHA256: 7f8e68a401ab779994c41d69a754d6c7187a6ac2ce3b03bdb1092ba6361b463b
+Name: 悬浮药丸独立版(roothide)
+Description: 桌面悬浮信息药丸独立版：最多三个竖屏悬浮窗 + 一个横屏悬浮窗，各窗口独立配置（实时网速 / CPU / 内存 / 时间 / 农历 / 公历 / 周几 / 电池电量），Liquid Glass 风格，透明度与字号可调，元素颜色可自定义或随机，拖动持久化，锁屏自动隐藏，截图/录屏/屏幕镜像时自动隐藏。1.0.14：悬浮药丸旋转同步主仓 2.2.36——承载窗口关闭系统自动旋转（setAutorotates:NO），窗口固定竖屏坐标系，内容旋转角只由前台 App 方向推导，消除旋转动画中途取到瞬时方向导致的错乱；修正逆时针横屏（LandscapeLeft 4）被上界误判丢弃的问题；设备方向通知改为仅触发即时轮询与动画结束后的补对齐，不再参与方向判定；旋转过渡期改用 setVisible:NO 统一隐藏，恢复前按最终方向对齐内容与位置。同步四模块位置微调按模块前缀读写独立坐标、固定位置为公共设置；设置页新增「启用悬浮药丸」总开关，控制中心按钮改为同一总开关。1.0.12：悬浮药丸旋转逻辑同步主仓 2.2.34/2.2.35——优化药丸旋转：①方向源改用 UIApplication 私有 _frontMostAppOrientation（直接返回前台应用界面方向，不依赖 SpringBoard 场景/状态栏方向，后者在 SpringBoard 进程恒报竖屏），并新增 0.4s 主线程方向轮询捕捉前台 App 横竖屏变化（SpringBoard 状态栏方向通知对前台 App 旋转不可靠）；竖屏应用只显示竖屏三悬浮、横屏应用只显示横屏悬浮，均不跟随传感器旋转、无黑影。②旋转过渡期整窗隐藏：状态栏方向变化预告（WillChange）后立即隐藏模块窗口，系统旋转快照不完全包含磨砂窗口（消除 UIVisualEffectView 黑块/黑角），旋转完成后恢复显隐。1.0.11：纯文字/去边框样式的文字反色完全改用 Helium 方案——移除旧的 0.05s 高频截图采样（慢且主线程开销大），改为 CABackdropLayer + colorInvert 反色滤镜 + 字形 mask：反色图层由 GPU 实时采样窗口背后内容，字形区域显示背景反色（深背景白字/亮背景黑字），背景变化零延迟跟随、无轮询、无主线程采样开销；「背景反色检测」滑杆随之移除。
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.muzi.mutool
+Section: Tweaks
+SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
+Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
+Icon: https://muzikeji.github.io/sileo/icons/mupill.png
+
+Package: com.muzi.mupill
+Version: 1.0.15
+Architecture: iphoneos-arm64
+Maintainer: Muzi
+Filename: rootless/com.muzi.mupill_1.0.15_iphoneos-arm64.deb
+Size: 298704
+MD5sum: 98f3a8a0157f4efef0830f93c8c19d98
+SHA256: 33f4bba7d08f3323059312ba5643c2480f3b42766eb12aa22c692faa7f9b5183
+Name: 悬浮药丸独立版(rootless)
+Description: 桌面悬浮信息药丸独立版：最多三个竖屏悬浮窗 + 一个横屏悬浮窗，各窗口独立配置（实时网速 / CPU / 内存 / 时间 / 农历 / 公历 / 周几 / 电池电量），Liquid Glass 风格，透明度与字号可调，元素颜色可自定义或随机，拖动持久化，锁屏自动隐藏，截图/录屏/屏幕镜像时自动隐藏。1.0.15：悬浮药丸天气指标图标根据天气实时变化（下雨展示下雨图标、晴天展示晴天图标等），中英文条件匹配、多云/阴/雾/雷/雪全面约束；修正多云被误判为晴夕的问题。 1.0.14：悬浮药丸旋转同步主仓 2.2.36——承载窗口关闭系统自动旋转（setAutorotates:NO），窗口固定竖屏坐标系，内容旋转角只由前台 App 方向推导，消除旋转动画中途取到瞬时方向导致的错乱；修正逆时针横屏（LandscapeLeft 4）被上界误判丢弃的问题；设备方向通知改为仅触发即时轮询与动画结束后的补对齐，不再参与方向判定；旋转过渡期改用 setVisible:NO 统一隐藏，恢复前按最终方向对齐内容与位置。同步四模块位置微调按模块前缀读写独立坐标、固定位置为公共设置；设置页新增「启用悬浮药丸」总开关，控制中心按钮改为同一总开关。1.0.12：悬浮药丸旋转逻辑同步主仓 2.2.34/2.2.35——优化药丸旋转：①方向源改用 UIApplication 私有 _frontMostAppOrientation（直接返回前台应用界面方向，不依赖 SpringBoard 场景/状态栏方向，后者在 SpringBoard 进程恒报竖屏），并新增 0.4s 主线程方向轮询捕捉前台 App 横竖屏变化（SpringBoard 状态栏方向通知对前台 App 旋转不可靠）；竖屏应用只显示竖屏三悬浮、横屏应用只显示横屏悬浮，均不跟随传感器旋转、无黑影。②旋转过渡期整窗隐藏：状态栏方向变化预告（WillChange）后立即隐藏模块窗口，系统旋转快照不完全包含磨砂窗口（消除 UIVisualEffectView 黑块/黑角），旋转完成后恢复显隐。1.0.11：纯文字/去边框样式的文字反色完全改用 Helium 方案——移除旧的 0.05s 高频截图采样（慢且主线程开销大），改为 CABackdropLayer + colorInvert 反色滤镜 + 字形 mask：反色图层由 GPU 实时采样窗口背后内容，字形区域显示背景反色（深背景白字/亮背景黑字），背景变化零延迟跟随、无轮询、无主线程采样开销；「背景反色检测」滑杆随之移除。
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.muzi.mutool
+Section: Tweaks
+SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
+Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
+Icon: https://muzikeji.github.io/sileo/icons/mupill.png
+
+Package: com.muzi.mupill
+Version: 1.0.15
+Architecture: iphoneos-arm64e
+Maintainer: Muzi
+Filename: roothide/com.muzi.mupill_1.0.15_iphoneos-arm64e.deb
+Size: 293480
+MD5sum: dde636ee0e91f213d88edd4d9db62867
+SHA256: de1bffa87affb014d916ec0266637e11bb0619136f111ce90be8da27ae0dc606
+Name: 悬浮药丸独立版(roothide)
+Description: 桌面悬浮信息药丸独立版：最多三个竖屏悬浮窗 + 一个横屏悬浮窗，各窗口独立配置（实时网速 / CPU / 内存 / 时间 / 农历 / 公历 / 周几 / 电池电量），Liquid Glass 风格，透明度与字号可调，元素颜色可自定义或随机，拖动持久化，锁屏自动隐藏，截图/录屏/屏幕镜像时自动隐藏。1.0.15：悬浮药丸天气指标图标根据天气实时变化（下雨展示下雨图标、晴天展示晴天图标等），中英文条件匹配、多云/阴/雾/雷/雪全面约束；修正多云被误判为晴夕的问题。 1.0.14：悬浮药丸旋转同步主仓 2.2.36——承载窗口关闭系统自动旋转（setAutorotates:NO），窗口固定竖屏坐标系，内容旋转角只由前台 App 方向推导，消除旋转动画中途取到瞬时方向导致的错乱；修正逆时针横屏（LandscapeLeft 4）被上界误判丢弃的问题；设备方向通知改为仅触发即时轮询与动画结束后的补对齐，不再参与方向判定；旋转过渡期改用 setVisible:NO 统一隐藏，恢复前按最终方向对齐内容与位置。同步四模块位置微调按模块前缀读写独立坐标、固定位置为公共设置；设置页新增「启用悬浮药丸」总开关，控制中心按钮改为同一总开关。1.0.12：悬浮药丸旋转逻辑同步主仓 2.2.34/2.2.35——优化药丸旋转：①方向源改用 UIApplication 私有 _frontMostAppOrientation（直接返回前台应用界面方向，不依赖 SpringBoard 场景/状态栏方向，后者在 SpringBoard 进程恒报竖屏），并新增 0.4s 主线程方向轮询捕捉前台 App 横竖屏变化（SpringBoard 状态栏方向通知对前台 App 旋转不可靠）；竖屏应用只显示竖屏三悬浮、横屏应用只显示横屏悬浮，均不跟随传感器旋转、无黑影。②旋转过渡期整窗隐藏：状态栏方向变化预告（WillChange）后立即隐藏模块窗口，系统旋转快照不完全包含磨砂窗口（消除 UIVisualEffectView 黑块/黑角），旋转完成后恢复显隐。1.0.11：纯文字/去边框样式的文字反色完全改用 Helium 方案——移除旧的 0.05s 高频截图采样（慢且主线程开销大），改为 CABackdropLayer + colorInvert 反色滤镜 + 字形 mask：反色图层由 GPU 实时采样窗口背后内容，字形区域显示背景反色（深背景白字/亮背景黑字），背景变化零延迟跟随、无轮询、无主线程采样开销；「背景反色检测」滑杆随之移除。
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.muzi.mutool
+Section: Tweaks
+SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
+Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
+Icon: https://muzikeji.github.io/sileo/icons/mupill.png
+
+Package: com.muzi.mupill
+Version: 1.0.16
+Architecture: iphoneos-arm64
+Maintainer: Muzi
+Filename: rootless/com.muzi.mupill_1.0.16_iphoneos-arm64.deb
+Size: 370722
+MD5sum: 3d38ea4688bfa67d85b23ce061306fd1
+SHA256: 6c23d7817df103d3729f117e1ce688f0ce660574f98e63561c57e47b9fecc50f
+Name: 悬浮药丸独立版(rootless)
+Description: 桌面悬浮信息药丸独立版：最多三个竖屏悬浮窗 + 一个横屏悬浮窗，各窗口独立配置（实时网速 / CPU / 内存 / 时间 / 农历 / 公历 / 周几 / 电池电量），Liquid Glass 风格，透明度与字号可调，元素颜色可自定义或随机，拖动持久化，锁屏自动隐藏，截图/录屏/屏幕镜像时自动隐藏。1.0.16：授权体系切换为与完整版 MUtool 相同的 MuziAuthShield 在线授权（Ed25519 验签、7 天令牌自动续期，购买入口 s.i58.xyz）；修复截图/录屏隐藏时 CATransaction flush 在动画提交事务内同步等待导致 SpringBoard SIGTRAP 进入安全模式。1.0.15：悬浮药丸天气指标图标根据天气实时变化（下雨展示下雨图标、晴天展示晴天图标等），中英文条件匹配、多云/阴/雾/雷/雪全面约束；修正多云被误判为晴夕的问题。 1.0.14：悬浮药丸旋转同步主仓 2.2.36——承载窗口关闭系统自动旋转（setAutorotates:NO），窗口固定竖屏坐标系，内容旋转角只由前台 App 方向推导，消除旋转动画中途取到瞬时方向导致的错乱；修正逆时针横屏（LandscapeLeft 4）被上界误判丢弃的问题；设备方向通知改为仅触发即时轮询与动画结束后的补对齐，不再参与方向判定；旋转过渡期改用 setVisible:NO 统一隐藏，恢复前按最终方向对齐内容与位置。同步四模块位置微调按模块前缀读写独立坐标、固定位置为公共设置；设置页新增「启用悬浮药丸」总开关，控制中心按钮改为同一总开关。1.0.12：悬浮药丸旋转逻辑同步主仓 2.2.34/2.2.35——优化药丸旋转：①方向源改用 UIApplication 私有 _frontMostAppOrientation（直接返回前台应用界面方向，不依赖 SpringBoard 场景/状态栏方向，后者在 SpringBoard 进程恒报竖屏），并新增 0.4s 主线程方向轮询捕捉前台 App 横竖屏变化（SpringBoard 状态栏方向通知对前台 App 旋转不可靠）；竖屏应用只显示竖屏三悬浮、横屏应用只显示横屏悬浮，均不跟随传感器旋转、无黑影。②旋转过渡期整窗隐藏：状态栏方向变化预告（WillChange）后立即隐藏模块窗口，系统旋转快照不完全包含磨砂窗口（消除 UIVisualEffectView 黑块/黑角），旋转完成后恢复显隐。1.0.11：纯文字/去边框样式的文字反色完全改用 Helium 方案——移除旧的 0.05s 高频截图采样（慢且主线程开销大），改为 CABackdropLayer + colorInvert 反色滤镜 + 字形 mask：反色图层由 GPU 实时采样窗口背后内容，字形区域显示背景反色（深背景白字/亮背景黑字），背景变化零延迟跟随、无轮询、无主线程采样开销；「背景反色检测」滑杆随之移除。
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.muzi.mutool
+Section: Tweaks
+SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
+Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
+Icon: https://muzikeji.github.io/sileo/icons/mupill.png
+
+Package: com.muzi.mupill
+Version: 1.0.16
+Architecture: iphoneos-arm64e
+Maintainer: Muzi
+Filename: roothide/com.muzi.mupill_1.0.16_iphoneos-arm64e.deb
+Size: 367374
+MD5sum: 074e3f275b06ba169348e4f76bdc287f
+SHA256: ceab849f400f319e062482ef2a47a73bf2e5872005f3044f0de2b814f6923b19
+Name: 悬浮药丸独立版(roothide)
+Description: 桌面悬浮信息药丸独立版：最多三个竖屏悬浮窗 + 一个横屏悬浮窗，各窗口独立配置（实时网速 / CPU / 内存 / 时间 / 农历 / 公历 / 周几 / 电池电量），Liquid Glass 风格，透明度与字号可调，元素颜色可自定义或随机，拖动持久化，锁屏自动隐藏，截图/录屏/屏幕镜像时自动隐藏。1.0.16：授权体系切换为与完整版 MUtool 相同的 MuziAuthShield 在线授权（Ed25519 验签、7 天令牌自动续期，购买入口 s.i58.xyz）；修复截图/录屏隐藏时 CATransaction flush 在动画提交事务内同步等待导致 SpringBoard SIGTRAP 进入安全模式。1.0.15：悬浮药丸天气指标图标根据天气实时变化（下雨展示下雨图标、晴天展示晴天图标等），中英文条件匹配、多云/阴/雾/雷/雪全面约束；修正多云被误判为晴夕的问题。 1.0.14：悬浮药丸旋转同步主仓 2.2.36——承载窗口关闭系统自动旋转（setAutorotates:NO），窗口固定竖屏坐标系，内容旋转角只由前台 App 方向推导，消除旋转动画中途取到瞬时方向导致的错乱；修正逆时针横屏（LandscapeLeft 4）被上界误判丢弃的问题；设备方向通知改为仅触发即时轮询与动画结束后的补对齐，不再参与方向判定；旋转过渡期改用 setVisible:NO 统一隐藏，恢复前按最终方向对齐内容与位置。同步四模块位置微调按模块前缀读写独立坐标、固定位置为公共设置；设置页新增「启用悬浮药丸」总开关，控制中心按钮改为同一总开关。1.0.12：悬浮药丸旋转逻辑同步主仓 2.2.34/2.2.35——优化药丸旋转：①方向源改用 UIApplication 私有 _frontMostAppOrientation（直接返回前台应用界面方向，不依赖 SpringBoard 场景/状态栏方向，后者在 SpringBoard 进程恒报竖屏），并新增 0.4s 主线程方向轮询捕捉前台 App 横竖屏变化（SpringBoard 状态栏方向通知对前台 App 旋转不可靠）；竖屏应用只显示竖屏三悬浮、横屏应用只显示横屏悬浮，均不跟随传感器旋转、无黑影。②旋转过渡期整窗隐藏：状态栏方向变化预告（WillChange）后立即隐藏模块窗口，系统旋转快照不完全包含磨砂窗口（消除 UIVisualEffectView 黑块/黑角），旋转完成后恢复显隐。1.0.11：纯文字/去边框样式的文字反色完全改用 Helium 方案——移除旧的 0.05s 高频截图采样（慢且主线程开销大），改为 CABackdropLayer + colorInvert 反色滤镜 + 字形 mask：反色图层由 GPU 实时采样窗口背后内容，字形区域显示背景反色（深背景白字/亮背景黑字），背景变化零延迟跟随、无轮询、无主线程采样开销；「背景反色检测」滑杆随之移除。
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.muzi.mutool
+Section: Tweaks
+SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
+Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
+Icon: https://muzikeji.github.io/sileo/icons/mupill.png
+
+Package: com.muzi.mupill
 Version: 1.0.2
 Architecture: iphoneos-arm64
 Maintainer: Muzi
@@ -835,210 +1039,6 @@ MD5sum: 18aed433714a74b962a3814df948ddd2
 SHA256: ba73f14bedc74b887ffb0efbf2d84f4d5152144255666e00cd327a5e2390c501
 Name: 悬浮药丸独立版(roothide)
 Description: 桌面悬浮信息药丸独立版：最多三个竖屏悬浮窗 + 一个横屏悬浮窗，各窗口独立配置（实时网速 / CPU / 内存 / 时间 / 农历 / 公历 / 周几 / 电池电量），Liquid Glass 风格，透明度与字号可调，元素颜色可自定义或随机，拖动持久化，锁屏自动隐藏，截图/录屏/屏幕镜像时自动隐藏
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.muzi.mutool
-Section: Tweaks
-SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
-Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
-Icon: https://muzikeji.github.io/sileo/icons/mupill.png
-
-Package: com.muzi.mupill
-Version: 1.0.10
-Architecture: iphoneos-arm64
-Maintainer: Muzi
-Filename: rootless/com.muzi.mupill_1.0.10_iphoneos-arm64.deb
-Size: 273942
-MD5sum: ec25d80609ad746cff1380efd8c62c1a
-SHA256: 45ba7bc597ffc667dac9411ed98aad71b967384ad96ac52a97a397dfe92cfb6a
-Name: 悬浮药丸独立版(rootless)
-Description: 桌面悬浮信息药丸独立版：最多三个竖屏悬浮窗 + 一个横屏悬浮窗，各窗口独立配置（实时网速 / CPU / 内存 / 时间 / 农历 / 公历 / 周几 / 电池电量），Liquid Glass 风格，透明度与字号可调，元素颜色可自定义或随机，拖动持久化，锁屏自动隐藏，截图/录屏/屏幕镜像时自动隐藏。1.0.10：透明/去边框样式的背景反色改为 0.05s 高频采样（只渲染药丸所在区域），反转响应接近即时，不再慢半拍。
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.muzi.mutool
-Section: Tweaks
-SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
-Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
-Icon: https://muzikeji.github.io/sileo/icons/mupill.png
-
-Package: com.muzi.mupill
-Version: 1.0.10
-Architecture: iphoneos-arm64e
-Maintainer: Muzi
-Filename: roothide/com.muzi.mupill_1.0.10_iphoneos-arm64e.deb
-Size: 269694
-MD5sum: f7938e794fd958e636ae98eaaeae9dac
-SHA256: 0611771ce5a3e898f0587aeb3d5b65170eacab60737cc0bb77f3e99e87309b5a
-Name: 悬浮药丸独立版(roothide)
-Description: 桌面悬浮信息药丸独立版：最多三个竖屏悬浮窗 + 一个横屏悬浮窗，各窗口独立配置（实时网速 / CPU / 内存 / 时间 / 农历 / 公历 / 周几 / 电池电量），Liquid Glass 风格，透明度与字号可调，元素颜色可自定义或随机，拖动持久化，锁屏自动隐藏，截图/录屏/屏幕镜像时自动隐藏。1.0.10：透明/去边框样式的背景反色改为 0.05s 高频采样（只渲染药丸所在区域），反转响应接近即时，不再慢半拍。
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.muzi.mutool
-Section: Tweaks
-SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
-Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
-Icon: https://muzikeji.github.io/sileo/icons/mupill.png
-
-Package: com.muzi.mupill
-Version: 1.0.11
-Architecture: iphoneos-arm64
-Maintainer: Muzi
-Filename: rootless/com.muzi.mupill_1.0.11_iphoneos-arm64.deb
-Size: 275536
-MD5sum: 3d087ec8a64e2cd6b92f1c4bad214af7
-SHA256: ba095dfac4a1ff45516723f4817497183e4c9174c45b3ec9573998d9a2b01638
-Name: 悬浮药丸独立版(rootless)
-Description: 桌面悬浮信息药丸独立版：最多三个竖屏悬浮窗 + 一个横屏悬浮窗，各窗口独立配置（实时网速 / CPU / 内存 / 时间 / 农历 / 公历 / 周几 / 电池电量），Liquid Glass 风格，透明度与字号可调，元素颜色可自定义或随机，拖动持久化，锁屏自动隐藏，截图/录屏/屏幕镜像时自动隐藏。1.0.11：纯文字/去边框样式的文字反色完全改用 Helium 方案——移除旧的 0.05s 高频截图采样（慢且主线程开销大），改为 CABackdropLayer + colorInvert 反色滤镜 + 字形 mask：反色图层由 GPU 实时采样窗口背后内容，字形区域显示背景反色（深背景白字/亮背景黑字），背景变化零延迟跟随、无轮询、无主线程采样开销；「背景反色检测」滑杆随之移除。
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.muzi.mutool
-Section: Tweaks
-SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
-Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
-Icon: https://muzikeji.github.io/sileo/icons/mupill.png
-
-Package: com.muzi.mupill
-Version: 1.0.11
-Architecture: iphoneos-arm64e
-Maintainer: Muzi
-Filename: roothide/com.muzi.mupill_1.0.11_iphoneos-arm64e.deb
-Size: 270576
-MD5sum: 4bd0c3d7ae4f0df46dcd12d13063e9bd
-SHA256: 511d54bb7d00f417c3f37de4338eddf257d93013c4a116a1eb073c89c2bee727
-Name: 悬浮药丸独立版(roothide)
-Description: 桌面悬浮信息药丸独立版：最多三个竖屏悬浮窗 + 一个横屏悬浮窗，各窗口独立配置（实时网速 / CPU / 内存 / 时间 / 农历 / 公历 / 周几 / 电池电量），Liquid Glass 风格，透明度与字号可调，元素颜色可自定义或随机，拖动持久化，锁屏自动隐藏，截图/录屏/屏幕镜像时自动隐藏。1.0.11：纯文字/去边框样式的文字反色完全改用 Helium 方案——移除旧的 0.05s 高频截图采样（慢且主线程开销大），改为 CABackdropLayer + colorInvert 反色滤镜 + 字形 mask：反色图层由 GPU 实时采样窗口背后内容，字形区域显示背景反色（深背景白字/亮背景黑字），背景变化零延迟跟随、无轮询、无主线程采样开销；「背景反色检测」滑杆随之移除。
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.muzi.mutool
-Section: Tweaks
-SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
-Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
-Icon: https://muzikeji.github.io/sileo/icons/mupill.png
-
-Package: com.muzi.mupill
-Version: 1.0.12
-Architecture: iphoneos-arm64
-Maintainer: Muzi
-Filename: rootless/com.muzi.mupill_1.0.12_iphoneos-arm64.deb
-Size: 276618
-MD5sum: ed1252f0dae3cde69aa406650637edf5
-SHA256: 3fc3321db1da4474b5620832fca37eff03ffe4f67d36fb0ce3a8425b89bedb7d
-Name: 悬浮药丸独立版(rootless)
-Description: 桌面悬浮信息药丸独立版：最多三个竖屏悬浮窗 + 一个横屏悬浮窗，各窗口独立配置（实时网速 / CPU / 内存 / 时间 / 农历 / 公历 / 周几 / 电池电量），Liquid Glass 风格，透明度与字号可调，元素颜色可自定义或随机，拖动持久化，锁屏自动隐藏，截图/录屏/屏幕镜像时自动隐藏。1.0.12：悬浮药丸旋转逻辑同步主仓 2.2.34/2.2.35——优化药丸旋转：①方向源改用 UIApplication 私有 _frontMostAppOrientation（直接返回前台应用界面方向，不依赖 SpringBoard 场景/状态栏方向，后者在 SpringBoard 进程恒报竖屏），并新增 0.4s 主线程方向轮询捕捉前台 App 横竖屏变化（SpringBoard 状态栏方向通知对前台 App 旋转不可靠）；竖屏应用只显示竖屏三悬浮、横屏应用只显示横屏悬浮，均不跟随传感器旋转、无黑影。②旋转过渡期整窗隐藏：状态栏方向变化预告（WillChange）后立即隐藏模块窗口，系统旋转快照不完全包含磨砂窗口（消除 UIVisualEffectView 黑块/黑角），旋转完成后恢复显隐。1.0.11：纯文字/去边框样式的文字反色完全改用 Helium 方案——移除旧的 0.05s 高频截图采样（慢且主线程开销大），改为 CABackdropLayer + colorInvert 反色滤镜 + 字形 mask：反色图层由 GPU 实时采样窗口背后内容，字形区域显示背景反色（深背景白字/亮背景黑字），背景变化零延迟跟随、无轮询、无主线程采样开销；「背景反色检测」滑杆随之移除。
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.muzi.mutool
-Section: Tweaks
-SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
-Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
-Icon: https://muzikeji.github.io/sileo/icons/mupill.png
-
-Package: com.muzi.mupill
-Version: 1.0.12
-Architecture: iphoneos-arm64e
-Maintainer: Muzi
-Filename: roothide/com.muzi.mupill_1.0.12_iphoneos-arm64e.deb
-Size: 271666
-MD5sum: b55b553272ae377660865fdd643ff225
-SHA256: dffec9525f24f183c7a73aeaa8a8a4d65ba2c2bac65f11d8d235b32bf178687e
-Name: 悬浮药丸独立版(roothide)
-Description: 桌面悬浮信息药丸独立版：最多三个竖屏悬浮窗 + 一个横屏悬浮窗，各窗口独立配置（实时网速 / CPU / 内存 / 时间 / 农历 / 公历 / 周几 / 电池电量），Liquid Glass 风格，透明度与字号可调，元素颜色可自定义或随机，拖动持久化，锁屏自动隐藏，截图/录屏/屏幕镜像时自动隐藏。1.0.12：悬浮药丸旋转逻辑同步主仓 2.2.34/2.2.35——优化药丸旋转：①方向源改用 UIApplication 私有 _frontMostAppOrientation（直接返回前台应用界面方向，不依赖 SpringBoard 场景/状态栏方向，后者在 SpringBoard 进程恒报竖屏），并新增 0.4s 主线程方向轮询捕捉前台 App 横竖屏变化（SpringBoard 状态栏方向通知对前台 App 旋转不可靠）；竖屏应用只显示竖屏三悬浮、横屏应用只显示横屏悬浮，均不跟随传感器旋转、无黑影。②旋转过渡期整窗隐藏：状态栏方向变化预告（WillChange）后立即隐藏模块窗口，系统旋转快照不完全包含磨砂窗口（消除 UIVisualEffectView 黑块/黑角），旋转完成后恢复显隐。1.0.11：纯文字/去边框样式的文字反色完全改用 Helium 方案——移除旧的 0.05s 高频截图采样（慢且主线程开销大），改为 CABackdropLayer + colorInvert 反色滤镜 + 字形 mask：反色图层由 GPU 实时采样窗口背后内容，字形区域显示背景反色（深背景白字/亮背景黑字），背景变化零延迟跟随、无轮询、无主线程采样开销；「背景反色检测」滑杆随之移除。
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.muzi.mutool
-Section: Tweaks
-SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
-Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
-Icon: https://muzikeji.github.io/sileo/icons/mupill.png
-
-Package: com.muzi.mupill
-Version: 1.0.14
-Architecture: iphoneos-arm64
-Maintainer: Muzi
-Filename: rootless/com.muzi.mupill_1.0.14_iphoneos-arm64.deb
-Size: 298982
-MD5sum: a99ccc8df91b04dcac0987b42033cc90
-SHA256: 9d78c03003cbcd82c08d1533c4099624c0834dacc8c57e6587afa83b484b9c79
-Name: 悬浮药丸独立版(rootless)
-Description: 桌面悬浮信息药丸独立版：最多三个竖屏悬浮窗 + 一个横屏悬浮窗，各窗口独立配置（实时网速 / CPU / 内存 / 时间 / 农历 / 公历 / 周几 / 电池电量），Liquid Glass 风格，透明度与字号可调，元素颜色可自定义或随机，拖动持久化，锁屏自动隐藏，截图/录屏/屏幕镜像时自动隐藏。1.0.14：悬浮药丸旋转同步主仓 2.2.36——承载窗口关闭系统自动旋转（setAutorotates:NO），窗口固定竖屏坐标系，内容旋转角只由前台 App 方向推导，消除旋转动画中途取到瞬时方向导致的错乱；修正逆时针横屏（LandscapeLeft 4）被上界误判丢弃的问题；设备方向通知改为仅触发即时轮询与动画结束后的补对齐，不再参与方向判定；旋转过渡期改用 setVisible:NO 统一隐藏，恢复前按最终方向对齐内容与位置。同步四模块位置微调按模块前缀读写独立坐标、固定位置为公共设置；设置页新增「启用悬浮药丸」总开关，控制中心按钮改为同一总开关。1.0.12：悬浮药丸旋转逻辑同步主仓 2.2.34/2.2.35——优化药丸旋转：①方向源改用 UIApplication 私有 _frontMostAppOrientation（直接返回前台应用界面方向，不依赖 SpringBoard 场景/状态栏方向，后者在 SpringBoard 进程恒报竖屏），并新增 0.4s 主线程方向轮询捕捉前台 App 横竖屏变化（SpringBoard 状态栏方向通知对前台 App 旋转不可靠）；竖屏应用只显示竖屏三悬浮、横屏应用只显示横屏悬浮，均不跟随传感器旋转、无黑影。②旋转过渡期整窗隐藏：状态栏方向变化预告（WillChange）后立即隐藏模块窗口，系统旋转快照不完全包含磨砂窗口（消除 UIVisualEffectView 黑块/黑角），旋转完成后恢复显隐。1.0.11：纯文字/去边框样式的文字反色完全改用 Helium 方案——移除旧的 0.05s 高频截图采样（慢且主线程开销大），改为 CABackdropLayer + colorInvert 反色滤镜 + 字形 mask：反色图层由 GPU 实时采样窗口背后内容，字形区域显示背景反色（深背景白字/亮背景黑字），背景变化零延迟跟随、无轮询、无主线程采样开销；「背景反色检测」滑杆随之移除。
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.muzi.mutool
-Section: Tweaks
-SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
-Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
-Icon: https://muzikeji.github.io/sileo/icons/mupill.png
-
-Package: com.muzi.mupill
-Version: 1.0.14
-Architecture: iphoneos-arm64e
-Maintainer: Muzi
-Filename: roothide/com.muzi.mupill_1.0.14_iphoneos-arm64e.deb
-Size: 293638
-MD5sum: 77d71be64921bf6b0d761337c09dd059
-SHA256: 7f8e68a401ab779994c41d69a754d6c7187a6ac2ce3b03bdb1092ba6361b463b
-Name: 悬浮药丸独立版(roothide)
-Description: 桌面悬浮信息药丸独立版：最多三个竖屏悬浮窗 + 一个横屏悬浮窗，各窗口独立配置（实时网速 / CPU / 内存 / 时间 / 农历 / 公历 / 周几 / 电池电量），Liquid Glass 风格，透明度与字号可调，元素颜色可自定义或随机，拖动持久化，锁屏自动隐藏，截图/录屏/屏幕镜像时自动隐藏。1.0.14：悬浮药丸旋转同步主仓 2.2.36——承载窗口关闭系统自动旋转（setAutorotates:NO），窗口固定竖屏坐标系，内容旋转角只由前台 App 方向推导，消除旋转动画中途取到瞬时方向导致的错乱；修正逆时针横屏（LandscapeLeft 4）被上界误判丢弃的问题；设备方向通知改为仅触发即时轮询与动画结束后的补对齐，不再参与方向判定；旋转过渡期改用 setVisible:NO 统一隐藏，恢复前按最终方向对齐内容与位置。同步四模块位置微调按模块前缀读写独立坐标、固定位置为公共设置；设置页新增「启用悬浮药丸」总开关，控制中心按钮改为同一总开关。1.0.12：悬浮药丸旋转逻辑同步主仓 2.2.34/2.2.35——优化药丸旋转：①方向源改用 UIApplication 私有 _frontMostAppOrientation（直接返回前台应用界面方向，不依赖 SpringBoard 场景/状态栏方向，后者在 SpringBoard 进程恒报竖屏），并新增 0.4s 主线程方向轮询捕捉前台 App 横竖屏变化（SpringBoard 状态栏方向通知对前台 App 旋转不可靠）；竖屏应用只显示竖屏三悬浮、横屏应用只显示横屏悬浮，均不跟随传感器旋转、无黑影。②旋转过渡期整窗隐藏：状态栏方向变化预告（WillChange）后立即隐藏模块窗口，系统旋转快照不完全包含磨砂窗口（消除 UIVisualEffectView 黑块/黑角），旋转完成后恢复显隐。1.0.11：纯文字/去边框样式的文字反色完全改用 Helium 方案——移除旧的 0.05s 高频截图采样（慢且主线程开销大），改为 CABackdropLayer + colorInvert 反色滤镜 + 字形 mask：反色图层由 GPU 实时采样窗口背后内容，字形区域显示背景反色（深背景白字/亮背景黑字），背景变化零延迟跟随、无轮询、无主线程采样开销；「背景反色检测」滑杆随之移除。
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.muzi.mutool
-Section: Tweaks
-SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
-Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
-Icon: https://muzikeji.github.io/sileo/icons/mupill.png
-
-Package: com.muzi.mupill
-Version: 1.0.15
-Architecture: iphoneos-arm64
-Maintainer: Muzi
-Filename: rootless/com.muzi.mupill_1.0.15_iphoneos-arm64.deb
-Size: 298704
-MD5sum: 98f3a8a0157f4efef0830f93c8c19d98
-SHA256: 33f4bba7d08f3323059312ba5643c2480f3b42766eb12aa22c692faa7f9b5183
-Name: 悬浮药丸独立版(rootless)
-Description: 桌面悬浮信息药丸独立版：最多三个竖屏悬浮窗 + 一个横屏悬浮窗，各窗口独立配置（实时网速 / CPU / 内存 / 时间 / 农历 / 公历 / 周几 / 电池电量），Liquid Glass 风格，透明度与字号可调，元素颜色可自定义或随机，拖动持久化，锁屏自动隐藏，截图/录屏/屏幕镜像时自动隐藏。1.0.15：悬浮药丸天气指标图标根据天气实时变化（下雨展示下雨图标、晴天展示晴天图标等），中英文条件匹配、多云/阴/雾/雷/雪全面约束；修正多云被误判为晴夕的问题。 1.0.14：悬浮药丸旋转同步主仓 2.2.36——承载窗口关闭系统自动旋转（setAutorotates:NO），窗口固定竖屏坐标系，内容旋转角只由前台 App 方向推导，消除旋转动画中途取到瞬时方向导致的错乱；修正逆时针横屏（LandscapeLeft 4）被上界误判丢弃的问题；设备方向通知改为仅触发即时轮询与动画结束后的补对齐，不再参与方向判定；旋转过渡期改用 setVisible:NO 统一隐藏，恢复前按最终方向对齐内容与位置。同步四模块位置微调按模块前缀读写独立坐标、固定位置为公共设置；设置页新增「启用悬浮药丸」总开关，控制中心按钮改为同一总开关。1.0.12：悬浮药丸旋转逻辑同步主仓 2.2.34/2.2.35——优化药丸旋转：①方向源改用 UIApplication 私有 _frontMostAppOrientation（直接返回前台应用界面方向，不依赖 SpringBoard 场景/状态栏方向，后者在 SpringBoard 进程恒报竖屏），并新增 0.4s 主线程方向轮询捕捉前台 App 横竖屏变化（SpringBoard 状态栏方向通知对前台 App 旋转不可靠）；竖屏应用只显示竖屏三悬浮、横屏应用只显示横屏悬浮，均不跟随传感器旋转、无黑影。②旋转过渡期整窗隐藏：状态栏方向变化预告（WillChange）后立即隐藏模块窗口，系统旋转快照不完全包含磨砂窗口（消除 UIVisualEffectView 黑块/黑角），旋转完成后恢复显隐。1.0.11：纯文字/去边框样式的文字反色完全改用 Helium 方案——移除旧的 0.05s 高频截图采样（慢且主线程开销大），改为 CABackdropLayer + colorInvert 反色滤镜 + 字形 mask：反色图层由 GPU 实时采样窗口背后内容，字形区域显示背景反色（深背景白字/亮背景黑字），背景变化零延迟跟随、无轮询、无主线程采样开销；「背景反色检测」滑杆随之移除。
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.muzi.mutool
-Section: Tweaks
-SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
-Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
-Icon: https://muzikeji.github.io/sileo/icons/mupill.png
-
-Package: com.muzi.mupill
-Version: 1.0.15
-Architecture: iphoneos-arm64e
-Maintainer: Muzi
-Filename: roothide/com.muzi.mupill_1.0.15_iphoneos-arm64e.deb
-Size: 293480
-MD5sum: dde636ee0e91f213d88edd4d9db62867
-SHA256: de1bffa87affb014d916ec0266637e11bb0619136f111ce90be8da27ae0dc606
-Name: 悬浮药丸独立版(roothide)
-Description: 桌面悬浮信息药丸独立版：最多三个竖屏悬浮窗 + 一个横屏悬浮窗，各窗口独立配置（实时网速 / CPU / 内存 / 时间 / 农历 / 公历 / 周几 / 电池电量），Liquid Glass 风格，透明度与字号可调，元素颜色可自定义或随机，拖动持久化，锁屏自动隐藏，截图/录屏/屏幕镜像时自动隐藏。1.0.15：悬浮药丸天气指标图标根据天气实时变化（下雨展示下雨图标、晴天展示晴天图标等），中英文条件匹配、多云/阴/雾/雷/雪全面约束；修正多云被误判为晴夕的问题。 1.0.14：悬浮药丸旋转同步主仓 2.2.36——承载窗口关闭系统自动旋转（setAutorotates:NO），窗口固定竖屏坐标系，内容旋转角只由前台 App 方向推导，消除旋转动画中途取到瞬时方向导致的错乱；修正逆时针横屏（LandscapeLeft 4）被上界误判丢弃的问题；设备方向通知改为仅触发即时轮询与动画结束后的补对齐，不再参与方向判定；旋转过渡期改用 setVisible:NO 统一隐藏，恢复前按最终方向对齐内容与位置。同步四模块位置微调按模块前缀读写独立坐标、固定位置为公共设置；设置页新增「启用悬浮药丸」总开关，控制中心按钮改为同一总开关。1.0.12：悬浮药丸旋转逻辑同步主仓 2.2.34/2.2.35——优化药丸旋转：①方向源改用 UIApplication 私有 _frontMostAppOrientation（直接返回前台应用界面方向，不依赖 SpringBoard 场景/状态栏方向，后者在 SpringBoard 进程恒报竖屏），并新增 0.4s 主线程方向轮询捕捉前台 App 横竖屏变化（SpringBoard 状态栏方向通知对前台 App 旋转不可靠）；竖屏应用只显示竖屏三悬浮、横屏应用只显示横屏悬浮，均不跟随传感器旋转、无黑影。②旋转过渡期整窗隐藏：状态栏方向变化预告（WillChange）后立即隐藏模块窗口，系统旋转快照不完全包含磨砂窗口（消除 UIVisualEffectView 黑块/黑角），旋转完成后恢复显隐。1.0.11：纯文字/去边框样式的文字反色完全改用 Helium 方案——移除旧的 0.05s 高频截图采样（慢且主线程开销大），改为 CABackdropLayer + colorInvert 反色滤镜 + 字形 mask：反色图层由 GPU 实时采样窗口背后内容，字形区域显示背景反色（深背景白字/亮背景黑字），背景变化零延迟跟随、无轮询、无主线程采样开销；「背景反色检测」滑杆随之移除。
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.muzi.mutool
-Section: Tweaks
-SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
-Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
-Icon: https://muzikeji.github.io/sileo/icons/mupill.png
-
-Package: com.muzi.mupill
-Version: 1.0.16
-Architecture: iphoneos-arm64
-Maintainer: Muzi
-Filename: rootless/com.muzi.mupill_1.0.16_iphoneos-arm64.deb
-Size: 370722
-MD5sum: 3d38ea4688bfa67d85b23ce061306fd1
-SHA256: 6c23d7817df103d3729f117e1ce688f0ce660574f98e63561c57e47b9fecc50f
-Name: 悬浮药丸独立版(rootless)
-Description: 桌面悬浮信息药丸独立版：最多三个竖屏悬浮窗 + 一个横屏悬浮窗，各窗口独立配置（实时网速 / CPU / 内存 / 时间 / 农历 / 公历 / 周几 / 电池电量），Liquid Glass 风格，透明度与字号可调，元素颜色可自定义或随机，拖动持久化，锁屏自动隐藏，截图/录屏/屏幕镜像时自动隐藏。1.0.16：授权体系切换为与完整版 MUtool 相同的 MuziAuthShield 在线授权（Ed25519 验签、7 天令牌自动续期，购买入口 s.i58.xyz）；修复截图/录屏隐藏时 CATransaction flush 在动画提交事务内同步等待导致 SpringBoard SIGTRAP 进入安全模式。1.0.15：悬浮药丸天气指标图标根据天气实时变化（下雨展示下雨图标、晴天展示晴天图标等），中英文条件匹配、多云/阴/雾/雷/雪全面约束；修正多云被误判为晴夕的问题。 1.0.14：悬浮药丸旋转同步主仓 2.2.36——承载窗口关闭系统自动旋转（setAutorotates:NO），窗口固定竖屏坐标系，内容旋转角只由前台 App 方向推导，消除旋转动画中途取到瞬时方向导致的错乱；修正逆时针横屏（LandscapeLeft 4）被上界误判丢弃的问题；设备方向通知改为仅触发即时轮询与动画结束后的补对齐，不再参与方向判定；旋转过渡期改用 setVisible:NO 统一隐藏，恢复前按最终方向对齐内容与位置。同步四模块位置微调按模块前缀读写独立坐标、固定位置为公共设置；设置页新增「启用悬浮药丸」总开关，控制中心按钮改为同一总开关。1.0.12：悬浮药丸旋转逻辑同步主仓 2.2.34/2.2.35——优化药丸旋转：①方向源改用 UIApplication 私有 _frontMostAppOrientation（直接返回前台应用界面方向，不依赖 SpringBoard 场景/状态栏方向，后者在 SpringBoard 进程恒报竖屏），并新增 0.4s 主线程方向轮询捕捉前台 App 横竖屏变化（SpringBoard 状态栏方向通知对前台 App 旋转不可靠）；竖屏应用只显示竖屏三悬浮、横屏应用只显示横屏悬浮，均不跟随传感器旋转、无黑影。②旋转过渡期整窗隐藏：状态栏方向变化预告（WillChange）后立即隐藏模块窗口，系统旋转快照不完全包含磨砂窗口（消除 UIVisualEffectView 黑块/黑角），旋转完成后恢复显隐。1.0.11：纯文字/去边框样式的文字反色完全改用 Helium 方案——移除旧的 0.05s 高频截图采样（慢且主线程开销大），改为 CABackdropLayer + colorInvert 反色滤镜 + 字形 mask：反色图层由 GPU 实时采样窗口背后内容，字形区域显示背景反色（深背景白字/亮背景黑字），背景变化零延迟跟随、无轮询、无主线程采样开销；「背景反色检测」滑杆随之移除。
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.muzi.mutool
-Section: Tweaks
-SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
-Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mupill.json
-Icon: https://muzikeji.github.io/sileo/icons/mupill.png
-
-Package: com.muzi.mupill
-Version: 1.0.16
-Architecture: iphoneos-arm64e
-Maintainer: Muzi
-Filename: roothide/com.muzi.mupill_1.0.16_iphoneos-arm64e.deb
-Size: 367374
-MD5sum: 074e3f275b06ba169348e4f76bdc287f
-SHA256: ceab849f400f319e062482ef2a47a73bf2e5872005f3044f0de2b814f6923b19
-Name: 悬浮药丸独立版(roothide)
-Description: 桌面悬浮信息药丸独立版：最多三个竖屏悬浮窗 + 一个横屏悬浮窗，各窗口独立配置（实时网速 / CPU / 内存 / 时间 / 农历 / 公历 / 周几 / 电池电量），Liquid Glass 风格，透明度与字号可调，元素颜色可自定义或随机，拖动持久化，锁屏自动隐藏，截图/录屏/屏幕镜像时自动隐藏。1.0.16：授权体系切换为与完整版 MUtool 相同的 MuziAuthShield 在线授权（Ed25519 验签、7 天令牌自动续期，购买入口 s.i58.xyz）；修复截图/录屏隐藏时 CATransaction flush 在动画提交事务内同步等待导致 SpringBoard SIGTRAP 进入安全模式。1.0.15：悬浮药丸天气指标图标根据天气实时变化（下雨展示下雨图标、晴天展示晴天图标等），中英文条件匹配、多云/阴/雾/雷/雪全面约束；修正多云被误判为晴夕的问题。 1.0.14：悬浮药丸旋转同步主仓 2.2.36——承载窗口关闭系统自动旋转（setAutorotates:NO），窗口固定竖屏坐标系，内容旋转角只由前台 App 方向推导，消除旋转动画中途取到瞬时方向导致的错乱；修正逆时针横屏（LandscapeLeft 4）被上界误判丢弃的问题；设备方向通知改为仅触发即时轮询与动画结束后的补对齐，不再参与方向判定；旋转过渡期改用 setVisible:NO 统一隐藏，恢复前按最终方向对齐内容与位置。同步四模块位置微调按模块前缀读写独立坐标、固定位置为公共设置；设置页新增「启用悬浮药丸」总开关，控制中心按钮改为同一总开关。1.0.12：悬浮药丸旋转逻辑同步主仓 2.2.34/2.2.35——优化药丸旋转：①方向源改用 UIApplication 私有 _frontMostAppOrientation（直接返回前台应用界面方向，不依赖 SpringBoard 场景/状态栏方向，后者在 SpringBoard 进程恒报竖屏），并新增 0.4s 主线程方向轮询捕捉前台 App 横竖屏变化（SpringBoard 状态栏方向通知对前台 App 旋转不可靠）；竖屏应用只显示竖屏三悬浮、横屏应用只显示横屏悬浮，均不跟随传感器旋转、无黑影。②旋转过渡期整窗隐藏：状态栏方向变化预告（WillChange）后立即隐藏模块窗口，系统旋转快照不完全包含磨砂窗口（消除 UIVisualEffectView 黑块/黑角），旋转完成后恢复显隐。1.0.11：纯文字/去边框样式的文字反色完全改用 Helium 方案——移除旧的 0.05s 高频截图采样（慢且主线程开销大），改为 CABackdropLayer + colorInvert 反色滤镜 + 字形 mask：反色图层由 GPU 实时采样窗口背后内容，字形区域显示背景反色（深背景白字/亮背景黑字），背景变化零延迟跟随、无轮询、无主线程采样开销；「背景反色检测」滑杆随之移除。
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: com.muzi.mutool
 Section: Tweaks
@@ -1889,6 +1889,22 @@ Section: Tweaks
 SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.scheduler.json
 Depiction: https://muzikeji.github.io/sileo/depictions/com.muzi.scheduler.json
 Icon: https://muzikeji.github.io/Sileo/icons/scheduler.png
+
+Package: com.muzikeji.splitfloat
+Version: 5.0.7
+Architecture: iphoneos-arm64e
+Maintainer: Muzi
+Filename: roothide/com.muzikeji.splitfloat_5.0.7_iphoneos-arm64e.deb
+Size: 172124
+MD5sum: 40016690c2f31e60a1f75602909ce7a4
+SHA256: ef4d6bffe0db71d119c86392ace9efb2437f37b00777367a1c5d557a22289636
+Name: MuziSplit
+Description: MuziSplit 是 iOS 16/17 的悬浮多窗插件：把任意 App 装进悬浮小窗实时运行，画面锁屏幕比例、四周无黑边，键盘/相机可用，最多五开，点任意位置置顶，底部上划关闭，缩成图标可拖动并在闲置后自动收纳，点顶部横条即切回 App 原生全屏。
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Section: Tweaks
+SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzikeji.splitfloat.json
+Depiction: https://muzikeji.github.io/sileo/depictions/com.muzikeji.splitfloat.json
+Icon: https://muzikeji.github.io/sileo/icons/com.muzikeji.splitfloat.png
 
 Package: com.yunx.app.ios
 Version: 0.1.1-14
