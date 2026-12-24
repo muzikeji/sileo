@@ -1970,6 +1970,22 @@ SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzikeji.splitfl
 Depiction: https://muzikeji.github.io/sileo/depictions/com.muzikeji.splitfloat.json
 Icon: https://muzikeji.github.io/sileo/icons/com.muzikeji.splitfloat.png
 
+Package: com.muzikeji.splitfloat
+Version: 5.1.5
+Architecture: iphoneos-arm64e
+Maintainer: Muzi
+Filename: roothide/com.muzikeji.splitfloat_5.1.5_iphoneos-arm64e.deb
+Size: 205044
+MD5sum: 8d099b1cc5b7be72dd4e8dcc5f8dead5
+SHA256: 495c1204b6200412b128089ec6fcdadb3f220306a212014003e82a8ecc59095f
+Name: MuziSplit
+Description: MuziSplit 是 iOS 16/17 的悬浮多窗插件：把任意 App 装进悬浮小窗实时运行，画面锁屏幕比例、四周无黑边，键盘/相机可用，最多五开，点任意位置置顶，底部上划关闭，缩成图标可拖动并在闲置后自动收纳，点顶部横条即切回 App 原生全屏。
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Section: Tweaks
+SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzikeji.splitfloat.json
+Depiction: https://muzikeji.github.io/sileo/depictions/com.muzikeji.splitfloat.json
+Icon: https://muzikeji.github.io/sileo/icons/com.muzikeji.splitfloat.png
+
 Package: com.yunx.app.ios
 Version: 0.1.1-14
 Architecture: iphoneos-arm64
