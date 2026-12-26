@@ -3,20 +3,20 @@ Label: 木子源
 Suite: stable
 Version: 1.0
 Codename: muzi
-Date: Sat, 26 Dec 2026 09:52:45 +0000
+Date: Sat, 26 Dec 2026 10:16:18 +0000
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: MUtool 多功能工具集越狱源。灵动岛电池胶囊、悬浮信息药丸、状态栏图标分色与 VPN 变色、温控调校、通话自动录音、录屏增强、定时任务、自动禁用 SIM、三合一状态栏、电池健康等。支持 rootless / roothide，iOS 15-17。
 
 MD5Sum:
- 0bd949880b8f5952e8aa6932738baec3 156341 Packages
- a78ff8baaceec706c095d0c3bc176a3b 16970 Packages.gz
- b912ecff6e7161811f43487ba414c459 15611 Packages.bz2
- 27da83b93e1eb5ef0efcd43af89a7039 13948 Packages.xz
- 52d8c19613268a29d410911cdfc8e782 16971 Packages.zst
+ e112b87b8a936395b0669beda5439902 157316 Packages
+ 7dbe9520e7bae6ea6d4f21b051526617 17050 Packages.gz
+ 87c908cb748519e7640faff7486edeea 15658 Packages.bz2
+ 9321b398366bd3e4105f915551fa4e8e 14012 Packages.xz
+ 6bdebac17a3f07901e5ccfd8e2be43fc 17053 Packages.zst
 SHA256:
- 243616578a727c6a276a4a2ec62f19d41e0b664c66971892b7c9119ec12e49af 156341 Packages
- e2ab5cad7abd401c421523694ffb5a9287861f37f7d744917b8021672ad7c116 16970 Packages.gz
- 919ee6584c518a2848bb92657da760644487224085e96afa732eadf8d7f10204 15611 Packages.bz2
- 1820fe1da9a61589cc0cf8b27f22de0a4a13216360c42c151bdf507cc4ef496c 13948 Packages.xz
- cc54a6014d7b702a6240942adfeff47493e266085472e188bcfab30a80205585 16971 Packages.zst
+ da70fae3380c7709f717243387cff3c54db8908a87f2966ddbe10e818ee3430e 157316 Packages
+ defc12a36a4904836934cd233d837055a45a6c486381ae9977682e13d18a33b7 17050 Packages.gz
+ aa9426130eeb1baa5115791d3ef0fa12d6aa22e750f2d6e9f1753107c050ce3d 15658 Packages.bz2
+ 27b125c394c5c7fc123d4a443a6978d692dd12d0a353444887fca4cd0c1dd205 14012 Packages.xz
+ 172b1c0d3fc47b6693870a86e47f75a65bf875283b58ac318fde6eb334a3b28b 17053 Packages.zst
